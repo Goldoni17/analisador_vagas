@@ -12692,5 +12692,32 @@
         ],
         "ingles": "Desejável",
         "modelo_trabalho": "Presencial"
+    },
+    {
+        "categoria": "Desenvolvedor Python",
+        "titulo": "Desenvolvedor(a) Pleno/Sênior",
+        "empresa": "Revena",
+        "url": "https://br.linkedin.com/jobs/view/desenvolvedor-a-pleno-s%C3%AAnior-at-revena-4493857041",
+        "data_coleta": "2026-11-29",
+        "hard_skills": [
+            "Python",
+            "FastAPI",
+            "React",
+            "PostgreSQL",
+            "ElasticSearch",
+            "AWS",
+            "EC2",
+            "S3",
+            "OpenAI GPT",
+            "LLMs",
+            "Inteligência Artificial",
+            "IA aplicada",
+            "GitHub Actions",
+            "Terraform",
+            "DevOps",
+            "Desenvolvimento de Software"
+        ],
+        "ingles": "Não mencionado",
+        "modelo_trabalho": "Não mencionado"
     }
 ]
