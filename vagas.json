@@ -12822,5 +12822,41 @@
         ],
         "ingles": "Obrigatório",
         "modelo_trabalho": "Híbrido"
+    },
+    {
+        "categoria": "Desenvolvedor Python",
+        "titulo": "Software Engineer III - Java / Python (Full Stack or Back End)",
+        "empresa": "JPMorganChase",
+        "url": "https://br.linkedin.com/jobs/view/software-engineer-iii-java-python-full-stack-or-back-end-at-jpmorganchase-4496007746",
+        "data_coleta": "2026-12-02",
+        "hard_skills": [
+            "Java",
+            "Python",
+            "Spring",
+            "Spring Boot",
+            "Docker",
+            "Kubernetes",
+            "SQL",
+            "NoSQL",
+            "Databricks",
+            "Cloud Technologies",
+            "System Design",
+            "System Architecture",
+            "Software Engineering",
+            "CI/CD",
+            "Continuous Delivery",
+            "Software Testing",
+            "Algorithms",
+            "Agile",
+            "SDLC",
+            "Application Resiliency",
+            "Security",
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Front-end Technologies",
+            "Mobile Development"
+        ],
+        "ingles": "Não mencionado",
+        "modelo_trabalho": "Não mencionado"
     }
 ]
