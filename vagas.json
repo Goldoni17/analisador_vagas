@@ -12858,5 +12858,33 @@
         ],
         "ingles": "Não mencionado",
         "modelo_trabalho": "Não mencionado"
+    },
+    {
+        "categoria": "Data Scientist",
+        "titulo": "Data Scientist",
+        "empresa": "Benup",
+        "url": "https://br.linkedin.com/jobs/view/data-scientist-at-benup-4496942956",
+        "data_coleta": "2026-12-03",
+        "hard_skills": [
+            "Modelos preditivos",
+            "Machine Learning",
+            "Modelos de propensão",
+            "Modelos de churn",
+            "Scoring de risco",
+            "Modelagem de limite de crédito",
+            "Modelos de sugestão",
+            "Estudos estatísticos",
+            "Métricas e indicadores",
+            "Testes A/B",
+            "Implantação de modelos em produção",
+            "Monitoramento de degradação de modelos",
+            "Monitoramento de drift",
+            "Análise de dados",
+            "Testes de hipótese",
+            "Segmentação",
+            "Análise de mercado"
+        ],
+        "ingles": "Não mencionado",
+        "modelo_trabalho": "Não mencionado"
     }
 ]
