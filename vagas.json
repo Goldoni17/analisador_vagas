@@ -12886,5 +12886,40 @@
         ],
         "ingles": "Não mencionado",
         "modelo_trabalho": "Não mencionado"
+    },
+    {
+        "categoria": "Data Scientist",
+        "titulo": "Senior Data Scientist",
+        "empresa": "Cint",
+        "url": "https://br.linkedin.com/jobs/view/senior-data-scientist-at-cint-4488992365",
+        "data_coleta": "2026-12-04",
+        "hard_skills": [
+            "Python",
+            "SQL",
+            "Spark",
+            "Machine Learning",
+            "Advanced Analytics",
+            "Statistical Methodology",
+            "Properties of Distributions",
+            "Hypothesis Testing",
+            "Parametric and Non-Parametric Tests",
+            "Survey Design",
+            "Sampling Theory",
+            "Experimental Design",
+            "Regression",
+            "Predictive Modeling",
+            "Stochastic Modeling",
+            "Simulation",
+            "Clustering",
+            "Tree-based Models",
+            "Digital Attribution",
+            "Media Measurement",
+            "Multivariate Testing",
+            "Big Data",
+            "Operations Research",
+            "Data Visualization"
+        ],
+        "ingles": "Não mencionado",
+        "modelo_trabalho": "Não mencionado"
     }
 ]
