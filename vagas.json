@@ -14334,5 +14334,28 @@
         ],
         "ingles": "Não mencionado",
         "modelo_trabalho": "Não mencionado"
+    },
+    {
+        "categoria": "Desenvolvedor Python",
+        "titulo": "Tech Lead Pyspark/Python",
+        "empresa": "Tata Consultancy Services",
+        "url": "https://br.linkedin.com/jobs/view/tech-lead-pyspark-python-at-tata-consultancy-services-4501511601",
+        "data_coleta": "2026-12-16",
+        "hard_skills": [
+            "PySpark",
+            "Python",
+            "SQL",
+            "Engenharia de Dados",
+            "Pipelines ETL/ELT",
+            "Processamento de Grandes Volumes de Dados",
+            "Otimização de Performance",
+            "Qualidade de Dados",
+            "Troubleshooting",
+            "Revisão de Código",
+            "Metodologias Ágeis",
+            "Planejamento de Sprints"
+        ],
+        "ingles": "Obrigatório",
+        "modelo_trabalho": "Não mencionado"
     }
 ]
