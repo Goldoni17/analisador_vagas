@@ -14448,5 +14448,50 @@
         ],
         "ingles": "Não mencionado",
         "modelo_trabalho": "Não mencionado"
+    },
+    {
+        "categoria": "Data Scientist",
+        "titulo": "Cientista de Dados Sênior (Desenvolvimento de Produtos)",
+        "empresa": "TransUnion",
+        "url": "https://br.linkedin.com/jobs/view/cientista-de-dados-s%C3%AAnior-desenvolvimento-de-produtos-at-transunion-4498662271",
+        "data_coleta": "2026-12-18",
+        "hard_skills": [
+            "Modelos Analíticos Preditivos",
+            "Modelagem de Riscos",
+            "Desenvolvimento de Atributos",
+            "Big Data",
+            "Manuseio de Banco de Dados",
+            "RStudio",
+            "SQL",
+            "Python"
+        ],
+        "ingles": "Obrigatório",
+        "modelo_trabalho": "Híbrido"
+    },
+    {
+        "categoria": "Data Scientist",
+        "titulo": "Cientista de Dados Sr",
+        "empresa": "Vivo (Telefônica Brasil)",
+        "url": "https://br.linkedin.com/jobs/view/cientista-de-dados-sr-at-vivo-telef%C3%B4nica-brasil-4500531631",
+        "data_coleta": "2026-12-18",
+        "hard_skills": [
+            "Modelagem de Crédito",
+            "Modelagem de Cobrança",
+            "Análise de Risco de Crédito",
+            "Previsão de Inadimplência",
+            "Otimização de Estratégias de Cobrança",
+            "Modelos Preditivos",
+            "Análise Estatística",
+            "Machine Learning",
+            "Aprendizado de Máquina",
+            "MLOps",
+            "Python",
+            "R",
+            "SQL",
+            "Ciência de Dados",
+            "Estatística"
+        ],
+        "ingles": "Não mencionado",
+        "modelo_trabalho": "Híbrido"
     }
 ]
