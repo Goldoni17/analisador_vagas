@@ -15268,5 +15268,30 @@
         ],
         "ingles": "Obrigatório",
         "modelo_trabalho": "Não mencionado"
+    },
+    {
+        "categoria": "AI Engineer",
+        "titulo": "Desenvolvedor Sênior de IA",
+        "empresa": "Conquest One",
+        "url": "https://br.linkedin.com/jobs/view/desenvolvedor-s%C3%AAnior-de-ia-at-conquest-one-4494391777",
+        "data_coleta": "2026-12-26",
+        "hard_skills": [
+            "Inteligência Artificial",
+            "IA Generativa",
+            "Agentes Inteligentes",
+            "APIs",
+            "Cloud Computing",
+            "Azure",
+            "Bancos de Dados Relacionais",
+            "Bancos de Dados Não Relacionais",
+            "DevOps",
+            "Versionamento",
+            "CI/CD",
+            "Pipelines de CI/CD",
+            "IA Embarcada",
+            "Plataformas de Dados"
+        ],
+        "ingles": "Não mencionado",
+        "modelo_trabalho": "Híbrido"
     }
 ]
